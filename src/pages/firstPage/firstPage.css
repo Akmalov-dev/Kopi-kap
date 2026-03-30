@@ -1,0 +1,108 @@
+.free-delivery{
+    height: 300px;
+    width: 1050px;
+    border: 2px solid;
+    margin-top: 30px;
+    margin-left: 200px;
+    display: flex;
+}
+.img-cup{
+    width: 300px;
+}
+.font-delivery{
+    color: green;
+    font-size: 110px;
+    margin-left: 100px;
+    margin-top: 45px;
+}
+.font-order{
+    color: green;
+    margin-left: 100px;
+    font-size: 60px;
+    margin-top: -120px;
+}
+.cappu1{
+    margin-left: 25px;
+    margin-top: 20px;
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+}
+.price{
+    display: flex;
+    gap: 50px;
+}
+.btn-plus{
+    background-color: #1BAE76;
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-style: none;
+    border-radius: 5px;
+    margin-left: 120px;
+}
+.btn-plus:active{
+    opacity: 70%;
+}
+.font-cappu{
+    font-size: 30px;
+    font-weight: bold;
+    margin-left: 25px;
+}
+.font-classic{
+    font-size: 20px;
+    margin-left: 25px;
+    margin-top: -10px;
+    color: grey;
+}
+.price{
+    margin-left: 10px;
+}
+.price-dollar{
+    font-size: 17px;
+    margin-left: 13px;
+    font-weight: bold;
+}
+.first-cappu{
+    border: 1px solid;
+    width: 300px;
+    margin-left: 100;
+    margin-top: 50px;
+    margin-left: 132px;
+    border-radius: 10px;
+}
+.cappucinos{
+    display: flex;
+}
+.Footer{
+    background-color: #1BAE76;  
+}
+.footer-links{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    height: 70px;
+}
+.img-home{
+    width: 50px;
+    height: 60px;
+    margin-top: 7px;
+}
+.img-coffee{
+    width: 100px;
+    height: 70px;
+}
+.img-heart{
+    width: 50px;
+    height: 50px;
+    margin-top: 11px;
+}
+.img-notification{
+    width: 50px;
+    height: 45px;  
+    margin-top: 13px; 
+}
+.empty{
+    font-size: 200px;
+    margin-left: 70px;
+}

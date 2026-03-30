@@ -1,0 +1,75 @@
+/* umumiy header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #1BAE76;
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+.search{
+    border-radius: 4px;
+    border-style: none;
+    margin-right: 10px;
+    height: 25px;
+}
+
+/* logo */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+/* linklar */
+.links {
+  display: flex;
+  gap: 25px;
+}
+
+.links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  transition: 0.3s;
+  position: relative;
+}
+
+/* hover effekt */
+.links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #f5c16c;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.links a:hover::after {
+  width: 100%;
+}
+
+.links a:hover {
+  color: #f5c16c;
+}
+
+/* button */
+.btn-profile {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  background: #f5c16c;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-profile:hover {
+  background: #ffae42;
+  transform: scale(1.05);
+}
